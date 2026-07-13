@@ -28,6 +28,17 @@ For the latest version of soundcloud-rpc, download the installer or executable f
 >
 > After running this command, the app should launch without any problem.
 
+## 🐧 Linux
+
+This fork runs on linux. Grab the AppImage or deb from the releases page, or build it yourself:
+
+```
+npm install
+npm run build-linux-appimage
+```
+
+Auto updates only work with the AppImage. Tray needs a systray extension on gnome, works out of the box on kde.
+
 ## ⚙️‍ Building
 
 Before installing and running this app, you must have [Node.js](https://nodejs.org/) installed on your machine.
