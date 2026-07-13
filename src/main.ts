@@ -165,6 +165,12 @@ function setupUpdater() {
         return;
     }
 
+    // updater only works from the appimage on linux
+    if (process.platform === 'linux' && !process.env.APPIMAGE) {
+        console.log('Not running from AppImage, skipping auto-updater');
+        return;
+    }
+
     autoUpdater.autoDownload = true;
     autoUpdater.autoInstallOnAppQuit = true;
 
